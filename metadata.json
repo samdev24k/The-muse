@@ -1,0 +1,6 @@
+{
+  "name": "Prerna: The Muse",
+  "description": "A museum-quality, cinematic digital scrapbook and storytelling portfolio celebrating Prerna's unique personality, creative artwork, and curated passions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
